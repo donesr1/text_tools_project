@@ -1,0 +1,51 @@
+lineID	genre	text	correct (1/0)	error type (if 0)		0.76	
+L3017	action	Stay with her.	1				
+L3080	action	Okay, tell you what, I'll give you a head start.  You take her to the station house.  Don't let her out of your sight. She's the only warm body we got left.	1				count
+L2957	action	Tell you what - I'll flip you a coin. If you win you can come with me.  If you don't win, you don't come.	1			Question	6
+L3126	action	Don't worry about the damn phone.  I won't answer it.	1			idiom	5
+L26946	action	Hicks, don't let him leave.	1			list continuation	1
+L36335	action	Pass me some whisky.	1				
+L57867	action	Watch me.	1				
+L57733	action	Don't bother.  Here's a bus ...	1				
+L102059	action	Forget it. It's a family prayer. My father, his father before him that sort of shit.	1				
+L104255	comedy	Scale the --	1				
+L118494	romance	Come on, we're going to get your coat.	1				
+L162730	comedy	Wake up, Lex! We just watched Jam's mom torch our fuckin' KISS tickets! Not REO Speedwagon! Not Journey! Not the Bay City Rollers! KISS! If you can think of a better reason to trash a bathroom, I'd sure like to hear it!	1				
+L234066	comedy	Don't fade on me now, Bear. Not unless you wanna hold Farrah on your lap in a room fulla felons.	1				
+L233481	comedy	I'm with you on that. And don't you think it needs a good female part? Increase the romance angle.	0	Question			
+L233232	comedy	Harry, look at me.	1				
+L233635	comedy	Wait. How about this?	0	Question			
+L282111	action	Run!	1				
+L290620	horror	Drive through it!	1				
+L427031	romance	She said you told her in every letter how much you loved her, how you wanted to marry her, have children with her...	0	list continuation			
+L427190	romance	Fuck the record. Now you listen to me and do exactly what I tell you.  Start back ten yards and take off from here. Not here... or there... but right here!  No excuses, Seeger! You are going to plant those legs here and then you're going to yank yourself over that wall because you have to! You want jets? Then do it, goddamnit!	1				
+L426718	romance	Don't lose any sleep over it. I wouldn't mind being the first woman to fly a jet fighter in combat.	1				
+L538432	action	Suppose HE'S holding a grudge?	0	Question			
+L620905	action	Perfect!...Get out of Sector G.  Now. Don't think.  Do it.	1				
+L620907	action	Pull them out.	1				
+L661291	comedy	Ah. Wait a minute. The university must know where he lives.	1				
+L69731	action	Treat to be here.	0	idiom			
+L234290	action	This is the only time you and I meet in public. Any business with me, handle it with him...	1				
+L259297	action	Look out, man. Lisa Blair, 26 East 7th St., apartment 16, 555-4817, BOOM!	1				
+L260045	horror	He was. Old jerko found a way to sneak out. Listen, I'll call you in an hour or so.	1				
+L373944	horror	Of all people.  Now say the truth. Do I look like Che Guevara.  C'mon.	0	Question			
+L373778	horror	Just keep him quiet.	1				
+L375748	romance	Please don't be negative, Drew, we have an acceptance list that would do The White House proud -- The Secretary-General of the UN, the Chairman of the FCC, nine Senators, I don't know how many Congressmen, and at least twelve of the Fortune '500'.	1				
+L376291	romance	Include me out.  I've had enough of the conversations.	1				
+L376444	romance	We're not getting anywhere here. Why don't we take some of the best out of this thing, let's consider it coolly, let's take a week --	1				
+L376222	romance	I was a little abrupt with you this afternoon, Drew.  Forgive me.  I want you to know I value your advice.	1				
+L376469	romance	Go right ahead.  Tell William Parrish how you betrayed him at a secret Board meeting.  And tell Allison how you got her father fired -- and he lost his company.	1				
+L376274	romance	I'd like to come, too.  See Susan strut her stuff.	0	idiom			
+L410778	action	Don't worry, Dix. I'm on a roll.	0	idiom			
+L410429	action	Doesn't look like much, but that's King Hell ice, man. Fry your brain out soon as look at you.	0	idiom			
+L410381	action	Those guys couldn't even find their own dicks with tweezers and a magnifying glass.  Tell you what, Bro. I'll make you a deal. I help you nail this A.I., you gotta do me one favour.	1				
+L410498	action	Case. Make yourselves comfortable.  Anyone like a taste?	0	Question			
+L410417	action	What's wrong? Don't like flying?	0	Question			
+L410393	action	Put the gun down, Case.	1				
+L410181	action	Since Armitage sold them a program on it. Put them years ahead of the competition.	0	idiom			
+L416755	horror	I don't know.  COuldn't get the right price, I suppose.	1				
+L416732	horror	Help me with this thing!	1				
+L416735	horror	Don't tell me it's not the gas!  Your mother thought she smelled gas.	1				
+L416946	horror	Look, I don't care if you believe me or not...	1			#N/A	
+L416937	horror	Listen to me, Grady, this is serious. Something really weird is happening.  It started out like just bad dreams but it's getting real bad.	1				
+L641108	comedy	Stop it!	1				

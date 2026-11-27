@@ -1,0 +1,5 @@
+genre	utterances	words	imp_%utt	imp_per1k	imp_with_please_%	question_%utt	please_per1k	thanks_per1k	apology_per1k	indirect_per1k	hedge_per1k
+action	45290	496215	13.7	14.62	1.0	29.4	0.67	0.82	1.08	0.67	2.98
+comedy	39842	441041	13.0	13.58	0.9	30.4	0.64	1.07	1.33	0.74	3.58
+horror	26686	283188	12.9	13.87	1.5	30.6	0.92	0.82	1.18	0.63	4.24
+romance	31583	354631	11.6	12.00	1.7	32.6	0.80	1.21	1.20	0.86	3.60

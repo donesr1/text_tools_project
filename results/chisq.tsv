@@ -1,0 +1,8 @@
+feature	chi2	df	p	cramers_V
+imperative	71.1	3	<.001	0.022
+question	91.7	3	<.001	0.025
+please	16.6	3	<.001	0.011
+thanks	46.0	3	<.001	0.018
+apology	16.0	3	<.01	0.011
+indirect	19.3	3	<.001	0.012
+hedge	67.0	3	<.001	0.022

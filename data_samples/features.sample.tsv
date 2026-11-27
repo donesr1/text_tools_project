@@ -1,0 +1,11 @@
+lineID	genre	words	imp_clauses	imp_please	question	please	thanks	apology	indirect	hedge
+L3546	action	10	2	0	0	0	0	0	0	0
+L3545	action	16	0	0	0	0	0	0	0	0
+L3497	action	12	0	0	0	0	0	0	0	1
+L3496	action	7	0	0	1	0	0	0	0	0
+L3493	action	5	0	0	1	0	0	0	0	0
+L3492	action	10	0	0	0	0	0	0	0	0
+L3491	action	7	0	0	1	0	0	0	0	0
+L3490	action	13	0	0	0	0	0	0	0	0
+L3489	action	19	1	0	1	0	0	0	1	0
+L3488	action	9	0	0	1	0	0	0	0	0
