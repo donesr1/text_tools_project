@@ -1,11 +1,3 @@
-#!/usr/bin/env bash
-# Step 5 (validation): draw a random sample of utterances flagged as containing
-# an imperative, next to their original text, for checking by hand.
-# Mark each row 1 (really an imperative) or 0 (false positive) in the last
-# column; precision = (sum of 1s) / (rows).
-#
-# Usage: bash scripts/05_sample_check.sh [n] [seed] > output/imperative_check.tsv
-
 set -euo pipefail
 N=${1:-50}
 SEED=${2:-42}
