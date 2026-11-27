@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Runs the whole pipeline. Put the corpus .txt files in data/ first.
 set -euo pipefail
 bash scripts/01_prepare.sh data output
 python3 scripts/02_tag.py < output/lines.tsv > output/tagged.tsv
