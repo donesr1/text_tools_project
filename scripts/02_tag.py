@@ -26,6 +26,5 @@ for p in rows():
     texts.append(p[3])
 
 for (lid, mid, genre), doc in zip(meta, nlp.pipe(texts, batch_size=1000)):
-    # "_" inside a token would confuse the word_TAG format, so swap it out
     toks = " ".join(f"{t.text.replace('_', '-')}_{t.tag_}" for t in doc if not t.is_space)
     print(f"{lid}\t{mid}\t{genre}\t{toks}")
