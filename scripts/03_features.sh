@@ -1,31 +1,3 @@
-#!/usr/bin/env bash
-# Step 3: extract request / politeness features from each tagged utterance.
-#
-# Input : output/tagged.tsv  (lineID, movieID, genre, word_TAG tokens)
-# Output: output/features.tsv, one row per utterance:
-#   lineID genre words imp_clauses imp_please question please thanks apology indirect hedge
-#
-# Feature definitions (Brown & Levinson 1987 in brackets):
-#   words       tokens that are not punctuation
-#   imp_clauses clauses whose first word is a base-form verb (VB): "Get out", "Sit down"
-#               [bald on-record request]. A clause starts at the beginning of the
-#               utterance or after . ! ? , ; : -- . Leading "please", interjections (UH)
-#               and "now"/"just"/"so" are skipped. "Do/Can/Will you ..." is NOT counted,
-#               because the tagger sometimes tags question-initial auxiliaries as VB.
-#               Negative imperatives ("Don't move", "Do not touch") are counted too;
-#               "Don't you ...?" and one-word checks like "remember?" / "see?" are not.
-#   imp_please  imperative clauses that also contain "please" [redressed request]
-#   question    1 if the utterance contains "?"
-#   please      count of "please" (incl. "pls") [negative politeness: minimizing imposition]
-#   thanks      thank / thanks / thankyou [positive politeness: gratitude]
-#   apology     sorry, apologize/apologise, "excuse me", pardon [negative politeness: apologize]
-#   indirect    clause-initial can/could/would/will + you [negative politeness:
-#               conventional indirectness, e.g. "Could you pass the salt?"]
-#   hedge       maybe, perhaps, possibly, "I think", "I guess", "kind of", "sort of"
-#               [negative politeness: hedging]
-#
-# Usage: bash scripts/03_features.sh output/tagged.tsv > output/features.tsv
-
 set -euo pipefail
 IN=${1:-output/tagged.tsv}
 
