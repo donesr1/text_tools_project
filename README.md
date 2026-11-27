@@ -17,8 +17,8 @@ from 617 movies, with IMDB genre labels. The corpus is not included here. Downlo
 Cristian Danescu-Niculescu-Mizil's Cornell page ("Legacy Data") and put the `.txt` files
 in `data/`.
 
-`data_samples/` has the first few rows of each intermediate file so you can see the
-formats without running anything.
+`data_samples/` has the first few rows of each intermediate file so the
+formats are seen without running anything.
 
 ## Setup
 
