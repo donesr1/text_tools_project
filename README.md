@@ -1,6 +1,6 @@
 # Requests and Politeness Across Movie Genres
 
-Course project for APLN 553, Montclair State University.
+Course project for Text Analysis Tools (APLN 553), Montclair State University.
 
 **Research question:** Do characters in different movie genres make requests differently?
 This project compares action, comedy, horror and romance films in the Cornell Movie-Dialogs
@@ -9,9 +9,9 @@ Corpus on imperatives, questions and politeness markers drawn from Brown & Levin
 ## Data
 
 Cornell Movie-Dialogs Corpus (Danescu-Niculescu-Mizil & Lee, 2011). The corpus is not
-included here. Download it from Cristian Danescu-Niculescu-Mizil's Cornell page
-("Legacy Data") and put the `.txt` files in `data/`. `data_samples/` shows the first rows
-of each intermediate file.
+included here: `bash scripts/00_download.sh` downloads it into `data/`. `data_samples/`
+shows sample input (`raw_*.sample.txt`, the first rows of the original files) and the
+first rows of each file the pipeline produces.
 
 ## Setup and running
 
@@ -25,6 +25,7 @@ bash run_all.sh
 
 | Step | Script | What it does |
 |---|---|---|
+| 0 | `00_download.sh` | Downloads and unpacks the corpus (`wget`, `unzip`) |
 | 1 | `01_prepare.sh` | Fixes encoding (`iconv`) and apostrophes (`sed`); assigns each movie one genre and joins lines to genres (`awk`) |
 | 2 | `02_tag.py` | Part-of-speech tags each line with spaCy, as `word_TAG` |
 | 3 | `03_features.sh` | Counts imperatives, questions and politeness markers per utterance (`awk`). Feature definitions are in the script's header |
