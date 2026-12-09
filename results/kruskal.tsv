@@ -1,0 +1,6 @@
+feature	H	df	p	effect_epsilon2	highest_genre_(median)
+imperative	8.9	3	0.030	0.030	action
+question	10.4	3	0.015	0.035	romance
+thanks	17.4	3	<.001	0.058	romance
+indirect	7.6	3	0.054	0.026	romance
+hedge	22.4	3	<.001	0.075	horror
