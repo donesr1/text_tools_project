@@ -1,17 +1,4 @@
 #!/usr/bin/env bash
-# Step 6: per-movie analysis.
-#
-# Lines from the same movie share a writer, so they are not independent. Here each
-# MOVIE is one data point: we compute each feature's rate per movie, keep movies with
-# at least MIN utterances, and compare the four genres with a Kruskal-Wallis test
-# (rank-based, so no normality assumption).
-#
-# Usage:  bash scripts/06_per_movie.sh [OUT_DIR] [MIN_UTTERANCES]
-# Needs:  OUT_DIR/features.tsv  (step 3)   OUT_DIR/lines.tsv  (step 1: lineID, movieID, genre, text)
-#         OUT_DIR/genre_map.tsv (step 1: movieID, genre, title)
-# Makes:  OUT_DIR/movie_profile.tsv  one row per movie: rates for 5 features
-#         OUT_DIR/movie_spread.tsv   per genre: n, min, Q1, median, Q3, max of each rate (the box plots)
-#         OUT_DIR/kruskal.tsv        H, df, p, effect size (epsilon-squared = H/(n-1)), highest genre
 
 set -euo pipefail
 OUT=${1:-output}
@@ -19,10 +6,6 @@ MIN=${2:-100}
 FEAT="$OUT/features.tsv"; LINES="$OUT/lines.tsv"; MAP="$OUT/genre_map.tsv"
 TAB=$'\t'
 
-# ---- 1. movie profile -------------------------------------------------------
-# features.tsv has no movieID, so join it to lines.tsv on lineID first.
-# Rates match the genre profile in step 4:
-#   imperative and question = % of the movie's utterances; the rest = per 1,000 words.
 awk -F'\t' -v MIN="$MIN" '
 BEGIN { OFS = "\t" }
 FILENAME == ARGV[1] { title[$1] = $3; next }                        # genre_map: movieID -> title
@@ -43,10 +26,8 @@ END {
     }
 }' "$MAP" "$LINES" "$FEAT" | (read -r h; echo "$h"; sort -t"$TAB" -k3,3 -k1,1V) > "$OUT/movie_profile.tsv"
 
-# columns 6-10 of movie_profile.tsv are the five features
-NAMES=(x x x x x x imperative question thanks indirect hedge)   # index = column number
+NAMES=(x x x x x x imperative question thanks indirect hedge)   
 
-# ---- 2. spread within genres (box-plot numbers) ----------------------------
 {
   printf 'feature\tgenre\tn_movies\tmin\tq1\tmedian\tq3\tmax\n'
   for c in 6 7 8 9 10; do
@@ -63,10 +44,6 @@ NAMES=(x x x x x x imperative question thanks indirect hedge)   # index = column
   done
 } > "$OUT/movie_spread.tsv"
 
-# ---- 3. Kruskal-Wallis across the four genres -------------------------------
-# H = 12 / (N(N+1)) * sum(R_g^2 / n_g) - 3(N+1), divided by the tie correction
-# 1 - sum(t^3 - t) / (N^3 - N). Ties get the average of the ranks they span.
-# p-value: chi-square survival function with df = k - 1 (df = 3 for four genres).
 {
   printf 'feature\tH\tdf\tp\teffect_epsilon2\thighest_genre_(median)\n'
   for c in 6 7 8 9 10; do
