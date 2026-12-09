@@ -31,7 +31,6 @@ bash run_all.sh
 | 3 | `03_features.sh` | Counts imperatives, questions and politeness markers per utterance (`awk`). Feature definitions are in the script's header |
 | 4 | `04_summarize.sh` | Rates per genre; chi-square and Cramér's V (`awk`) |
 | 5 | `05_sample_check.sh` | Random sample of flagged imperatives for hand-checking (`shuf`, `awk`) |
-| 6 | `06_per_movie.sh` | Movie-level rates and Kruskal-Wallis tests (`awk`, `sort`) |
 
 ## Results
 
