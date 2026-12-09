@@ -38,4 +38,3 @@ bash run_all.sh
 - `results/chisq.tsv`: chi-square and Cramér's V
 - `results/imperative_check.tsv`: hand-annotated sample (precision 38/50 = 76%)
 - `results/movie_profile.tsv`, `movie_spread.tsv`, `kruskal.tsv`: per-movie analysis
-- `figures/`: pipeline diagram and tagged examples used in the write-up and slides
